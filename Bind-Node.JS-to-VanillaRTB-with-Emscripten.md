@@ -1,0 +1,1 @@
+https://willowtreeapps.com/ideas/how-to-use-native-libraries-on-node-js-with-emscripten
