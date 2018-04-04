@@ -52,7 +52,6 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ```bash
 brew doctor
 brew install cmake
-brew install boost
 ```
 
 ### npm/node.js installation(OSX HomeBrew)
