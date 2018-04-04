@@ -48,7 +48,7 @@ sudo make -j4 install
 ```bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
 ``` 
-### Then run below commands to install latest cmake and boost
+### Then run below commands to install latest cmake
 ```bash
 brew doctor
 brew install cmake
